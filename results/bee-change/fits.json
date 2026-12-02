@@ -1,0 +1,550 @@
+{
+  "training_seeds": [
+    1501,
+    1502,
+    1503,
+    1504,
+    1505,
+    1506,
+    1507,
+    1508,
+    1509,
+    1510,
+    1511,
+    1512,
+    1513,
+    1514,
+    1515,
+    1516,
+    1517,
+    1518,
+    1519,
+    1520,
+    1521,
+    1522,
+    1523,
+    1524
+  ],
+  "held_out_seeds": [
+    1525,
+    1526,
+    1527,
+    1528,
+    1529,
+    1530,
+    1531,
+    1532
+  ],
+  "bees": 120,
+  "steps": 90,
+  "change_tick": 46,
+  "quorum": 0.55,
+  "fits": {
+    "bayesian": {
+      "before": {
+        "conventional": {
+          "rates": {
+            "discovery_A": 0.07354337368235209,
+            "discovery_B": 0.009197170669176462,
+            "discovery_C": 0.001204025477687136,
+            "recruitment_A": 0.4505550955385935,
+            "recruitment_B": 0.6438297680903499,
+            "recruitment_C": 0.9043243451989508,
+            "abandonment_A": 0.11304572015357253,
+            "abandonment_B": 0.02464715882279424,
+            "abandonment_C": 0.0020443568239764823,
+            "inhibition": 0.0
+          },
+          "training_rate_l2": 0.11111992630508424,
+          "held_out_commitment_rmse": 0.1317544117800298
+        },
+        "extended": {
+          "rates": {
+            "discovery_A": 0.0735433736823521,
+            "discovery_B": 0.00919717066917644,
+            "discovery_C": 0.0012040254776871668,
+            "recruitment_A": 0.45055509553859335,
+            "recruitment_B": 0.6438297680903505,
+            "recruitment_C": 0.9043243451989526,
+            "abandonment_A": 0.11304572015357249,
+            "abandonment_B": 0.024647158822794266,
+            "abandonment_C": 0.0020443568239766115,
+            "inhibition": 0.0,
+            "investigation_commitment": 0.0,
+            "uncertainty_input": 0.0,
+            "learning": 0.03842266954711161
+          },
+          "training_rate_l2": 0.27912631547852573,
+          "half_saturation_prior_units": 0.00033546472626668893,
+          "held_out_commitment_rmse": 0.13175441178037056,
+          "held_out_variance_rmse": 0.022361068962311683
+        },
+        "reduction": {
+          "boundary": "saturated",
+          "method": "half-saturation reached profile endpoint",
+          "refit": {
+            "rates": {
+              "discovery_A": 0.07354337368235203,
+              "discovery_B": 0.009197170669176497,
+              "discovery_C": 0.0012040254776871412,
+              "recruitment_A": 0.4505550955385937,
+              "recruitment_B": 0.6438297680903498,
+              "recruitment_C": 0.9043243451989509,
+              "abandonment_A": 0.11304572015357253,
+              "abandonment_B": 0.02464715882279427,
+              "abandonment_C": 0.0020443568239765075,
+              "inhibition": 0.0,
+              "uncertainty_input": 0.0,
+              "learning": 0.03840903076150794
+            },
+            "training_rate_l2": 0.27911901054078075,
+            "held_out_commitment_rmse": 0.1317544117803698,
+            "held_out_variance_rmse": 0.022360021187078218
+          }
+        }
+      },
+      "after": {
+        "conventional": {
+          "rates": {
+            "discovery_A": 0.0,
+            "discovery_B": 0.08581980685330771,
+            "discovery_C": 0.0,
+            "recruitment_A": 2.184210610991482,
+            "recruitment_B": 0.0,
+            "recruitment_C": 0.0,
+            "abandonment_A": 0.008296926804026392,
+            "abandonment_B": 0.007633152605174572,
+            "abandonment_C": 0.0,
+            "inhibition": 0.004632719002980907
+          },
+          "training_rate_l2": 0.04733474824808365,
+          "held_out_commitment_rmse": 0.0674771640480907
+        },
+        "extended": {
+          "rates": {
+            "discovery_A": 0.0,
+            "discovery_B": 0.0,
+            "discovery_C": 0.0,
+            "recruitment_A": 2.7963408487004444,
+            "recruitment_B": 0.0,
+            "recruitment_C": 0.0,
+            "abandonment_A": 0.046459467011494754,
+            "abandonment_B": 0.003882066967740435,
+            "abandonment_C": 0.0,
+            "inhibition": 0.016226158928576272,
+            "investigation_commitment": 1693.464013391907,
+            "uncertainty_input": 0.0008449955633780857,
+            "learning": 621.748010426843
+          },
+          "training_rate_l2": 0.05413070224777355,
+          "half_saturation_prior_units": 2980.9447390124515,
+          "held_out_commitment_rmse": 0.05947435664181703,
+          "held_out_variance_rmse": 0.010815090318466279
+        },
+        "reduction": {
+          "boundary": "linear",
+          "method": "half-saturation reached profile endpoint",
+          "refit": {
+            "rates": {
+              "discovery_A": 0.0,
+              "discovery_B": 0.0,
+              "discovery_C": 0.0,
+              "recruitment_A": 2.7964232463003054,
+              "recruitment_B": 0.0,
+              "recruitment_C": 0.0,
+              "abandonment_A": 0.046464106066365744,
+              "abandonment_B": 0.0038822924968455676,
+              "abandonment_C": 0.0,
+              "inhibition": 0.016227446699496634,
+              "investigation_commitment": 0.5681158742561638,
+              "uncertainty_input": 0.0008449368184756176,
+              "learning": 0.2085523830823741
+            },
+            "training_rate_l2": 0.05413041109443366,
+            "held_out_commitment_rmse": 0.059475607381848435,
+            "held_out_variance_rmse": 0.010815226536792837
+          }
+        }
+      }
+    },
+    "active (λ=0)": {
+      "before": {
+        "conventional": {
+          "rates": {
+            "discovery_A": 0.07354337368235209,
+            "discovery_B": 0.009197170669176462,
+            "discovery_C": 0.001204025477687136,
+            "recruitment_A": 0.4505550955385935,
+            "recruitment_B": 0.6438297680903499,
+            "recruitment_C": 0.9043243451989508,
+            "abandonment_A": 0.11304572015357253,
+            "abandonment_B": 0.02464715882279424,
+            "abandonment_C": 0.0020443568239764823,
+            "inhibition": 0.0
+          },
+          "training_rate_l2": 0.11111992630508424,
+          "held_out_commitment_rmse": 0.1317544117800298
+        },
+        "extended": {
+          "rates": {
+            "discovery_A": 0.0735433736823521,
+            "discovery_B": 0.00919717066917644,
+            "discovery_C": 0.0012040254776871668,
+            "recruitment_A": 0.45055509553859335,
+            "recruitment_B": 0.6438297680903505,
+            "recruitment_C": 0.9043243451989526,
+            "abandonment_A": 0.11304572015357249,
+            "abandonment_B": 0.024647158822794266,
+            "abandonment_C": 0.0020443568239766115,
+            "inhibition": 0.0,
+            "investigation_commitment": 0.0,
+            "uncertainty_input": 0.0,
+            "learning": 0.03842266954711161
+          },
+          "training_rate_l2": 0.27912631547852573,
+          "half_saturation_prior_units": 0.00033546472626668893,
+          "held_out_commitment_rmse": 0.13175441178037056,
+          "held_out_variance_rmse": 0.022361068962311683
+        },
+        "reduction": {
+          "boundary": "saturated",
+          "method": "half-saturation reached profile endpoint",
+          "refit": {
+            "rates": {
+              "discovery_A": 0.07354337368235203,
+              "discovery_B": 0.009197170669176497,
+              "discovery_C": 0.0012040254776871412,
+              "recruitment_A": 0.4505550955385937,
+              "recruitment_B": 0.6438297680903498,
+              "recruitment_C": 0.9043243451989509,
+              "abandonment_A": 0.11304572015357253,
+              "abandonment_B": 0.02464715882279427,
+              "abandonment_C": 0.0020443568239765075,
+              "inhibition": 0.0,
+              "uncertainty_input": 0.0,
+              "learning": 0.03840903076150794
+            },
+            "training_rate_l2": 0.27911901054078075,
+            "held_out_commitment_rmse": 0.1317544117803698,
+            "held_out_variance_rmse": 0.022360021187078218
+          }
+        }
+      },
+      "after": {
+        "conventional": {
+          "rates": {
+            "discovery_A": 0.0,
+            "discovery_B": 0.08581980685330771,
+            "discovery_C": 0.0,
+            "recruitment_A": 2.184210610991482,
+            "recruitment_B": 0.0,
+            "recruitment_C": 0.0,
+            "abandonment_A": 0.008296926804026392,
+            "abandonment_B": 0.007633152605174572,
+            "abandonment_C": 0.0,
+            "inhibition": 0.004632719002980907
+          },
+          "training_rate_l2": 0.04733474824808365,
+          "held_out_commitment_rmse": 0.0674771640480907
+        },
+        "extended": {
+          "rates": {
+            "discovery_A": 0.0,
+            "discovery_B": 0.0,
+            "discovery_C": 0.0,
+            "recruitment_A": 2.7963408487004444,
+            "recruitment_B": 0.0,
+            "recruitment_C": 0.0,
+            "abandonment_A": 0.046459467011494754,
+            "abandonment_B": 0.003882066967740435,
+            "abandonment_C": 0.0,
+            "inhibition": 0.016226158928576272,
+            "investigation_commitment": 1693.464013391907,
+            "uncertainty_input": 0.0008449955633780857,
+            "learning": 621.748010426843
+          },
+          "training_rate_l2": 0.05413070224777355,
+          "half_saturation_prior_units": 2980.9447390124515,
+          "held_out_commitment_rmse": 0.05947435664181703,
+          "held_out_variance_rmse": 0.010815090318466279
+        },
+        "reduction": {
+          "boundary": "linear",
+          "method": "half-saturation reached profile endpoint",
+          "refit": {
+            "rates": {
+              "discovery_A": 0.0,
+              "discovery_B": 0.0,
+              "discovery_C": 0.0,
+              "recruitment_A": 2.7964232463003054,
+              "recruitment_B": 0.0,
+              "recruitment_C": 0.0,
+              "abandonment_A": 0.046464106066365744,
+              "abandonment_B": 0.0038822924968455676,
+              "abandonment_C": 0.0,
+              "inhibition": 0.016227446699496634,
+              "investigation_commitment": 0.5681158742561638,
+              "uncertainty_input": 0.0008449368184756176,
+              "learning": 0.2085523830823741
+            },
+            "training_rate_l2": 0.05413041109443366,
+            "held_out_commitment_rmse": 0.059475607381848435,
+            "held_out_variance_rmse": 0.010815226536792837
+          }
+        }
+      }
+    },
+    "active (λ=0.45)": {
+      "before": {
+        "conventional": {
+          "rates": {
+            "discovery_A": 0.1478149481397469,
+            "discovery_B": 0.01992369417073173,
+            "discovery_C": 0.0019244309152700119,
+            "recruitment_A": 0.45563092102105984,
+            "recruitment_B": 0.7446383689612553,
+            "recruitment_C": 1.3231242154722813,
+            "abandonment_A": 0.1678483826536907,
+            "abandonment_B": 0.043194624570866647,
+            "abandonment_C": 0.013896385662797028,
+            "inhibition": 0.0
+          },
+          "training_rate_l2": 0.21191810514206233,
+          "held_out_commitment_rmse": 0.14624686949574936
+        },
+        "extended": {
+          "rates": {
+            "discovery_A": 0.14781494813974685,
+            "discovery_B": 0.01992369417073179,
+            "discovery_C": 0.0019244309152700184,
+            "recruitment_A": 0.45563092102105845,
+            "recruitment_B": 0.7446383689612536,
+            "recruitment_C": 1.3231242154722793,
+            "abandonment_A": 0.16784838265369048,
+            "abandonment_B": 0.043194624570866536,
+            "abandonment_C": 0.013896385662796973,
+            "inhibition": 0.0,
+            "investigation_commitment": 0.0,
+            "uncertainty_input": 0.0,
+            "learning": 0.0751255315930131
+          },
+          "training_rate_l2": 0.5078398202969214,
+          "half_saturation_prior_units": 0.00033546461582893017,
+          "held_out_commitment_rmse": 0.14624686949664525,
+          "held_out_variance_rmse": 0.019660828311078817
+        },
+        "reduction": {
+          "boundary": "saturated",
+          "method": "half-saturation reached profile endpoint",
+          "refit": {
+            "rates": {
+              "discovery_A": 0.14781494813974688,
+              "discovery_B": 0.01992369417073154,
+              "discovery_C": 0.0019244309152699824,
+              "recruitment_A": 0.4556309210210594,
+              "recruitment_B": 0.744638368961257,
+              "recruitment_C": 1.3231242154722824,
+              "abandonment_A": 0.1678483826536907,
+              "abandonment_B": 0.04319462457086664,
+              "abandonment_C": 0.013896385662797044,
+              "inhibition": 0.0,
+              "uncertainty_input": 0.0,
+              "learning": 0.07509884125065686
+            },
+            "training_rate_l2": 0.5078321528371564,
+            "held_out_commitment_rmse": 0.146246869496645,
+            "held_out_variance_rmse": 0.019658558721012527
+          }
+        }
+      },
+      "after": {
+        "conventional": {
+          "rates": {
+            "discovery_A": 0.0,
+            "discovery_B": 0.1244066761346602,
+            "discovery_C": 0.0,
+            "recruitment_A": 3.1500407386417044,
+            "recruitment_B": 0.0,
+            "recruitment_C": 0.0,
+            "abandonment_A": 0.0,
+            "abandonment_B": 0.014567590528301073,
+            "abandonment_C": 0.0,
+            "inhibition": 0.00627025742648947
+          },
+          "training_rate_l2": 0.046078677509248926,
+          "held_out_commitment_rmse": 0.0729964181703321
+        },
+        "extended": {
+          "rates": {
+            "discovery_A": 0.0,
+            "discovery_B": 0.1244066761346602,
+            "discovery_C": 0.0,
+            "recruitment_A": 3.150040738641705,
+            "recruitment_B": 0.0,
+            "recruitment_C": 0.0,
+            "abandonment_A": 0.0,
+            "abandonment_B": 0.014567590528301073,
+            "abandonment_C": 0.0,
+            "inhibition": 0.006270257426489473,
+            "investigation_commitment": 0.0,
+            "uncertainty_input": 0.0,
+            "learning": 0.023658915678904265
+          },
+          "training_rate_l2": 0.050297951931377656,
+          "half_saturation_prior_units": 0.0003354645377016944,
+          "held_out_commitment_rmse": 0.07299641822461365,
+          "held_out_variance_rmse": 0.002439631501728622
+        },
+        "reduction": {
+          "boundary": "saturated",
+          "method": "half-saturation reached profile endpoint",
+          "refit": {
+            "rates": {
+              "discovery_A": 0.0,
+              "discovery_B": 0.1244066761346602,
+              "discovery_C": 0.0,
+              "recruitment_A": 3.150040738641706,
+              "recruitment_B": 0.0,
+              "recruitment_C": 0.0,
+              "abandonment_A": 0.0,
+              "abandonment_B": 0.014567590528301073,
+              "abandonment_C": 0.0,
+              "inhibition": 0.006270257426489471,
+              "uncertainty_input": 0.0,
+              "learning": 0.023627407857739938
+            },
+            "training_rate_l2": 0.05029741296974012,
+            "held_out_commitment_rmse": 0.07299641822472307,
+            "held_out_variance_rmse": 0.0024396389872551614
+          }
+        }
+      }
+    },
+    "active (λ=1.5)": {
+      "before": {
+        "conventional": {
+          "rates": {
+            "discovery_A": 0.06366168695682521,
+            "discovery_B": 0.012055881585520942,
+            "discovery_C": 0.000569005499294175,
+            "recruitment_A": 0.49147456621282415,
+            "recruitment_B": 0.7222273955233718,
+            "recruitment_C": 1.2140992825320671,
+            "abandonment_A": 0.1492748039570765,
+            "abandonment_B": 0.05740120128313718,
+            "abandonment_C": 0.01703900576280861,
+            "inhibition": 0.0
+          },
+          "training_rate_l2": 0.10465348670421329,
+          "held_out_commitment_rmse": 0.10740635966970745
+        },
+        "extended": {
+          "rates": {
+            "discovery_A": 0.06366168695682535,
+            "discovery_B": 0.012055881585520935,
+            "discovery_C": 0.0005690054992941268,
+            "recruitment_A": 0.49147456621282337,
+            "recruitment_B": 0.7222273955233703,
+            "recruitment_C": 1.2140992825320684,
+            "abandonment_A": 0.14927480395707649,
+            "abandonment_B": 0.05740120128313705,
+            "abandonment_C": 0.017039005762808666,
+            "inhibition": 0.0,
+            "investigation_commitment": 0.0,
+            "uncertainty_input": 0.0,
+            "learning": 0.09385940472237288
+          },
+          "training_rate_l2": 0.5976862384299522,
+          "half_saturation_prior_units": 0.0003354638053405278,
+          "held_out_commitment_rmse": 0.1074063596777776,
+          "held_out_variance_rmse": 0.020626638713759103
+        },
+        "reduction": {
+          "boundary": "saturated",
+          "method": "half-saturation reached profile endpoint",
+          "refit": {
+            "rates": {
+              "discovery_A": 0.06366168695682523,
+              "discovery_B": 0.0120558815855209,
+              "discovery_C": 0.0005690054992941375,
+              "recruitment_A": 0.4914745662128243,
+              "recruitment_B": 0.7222273955233692,
+              "recruitment_C": 1.2140992825320684,
+              "abandonment_A": 0.14927480395707657,
+              "abandonment_B": 0.05740120128313693,
+              "abandonment_C": 0.017039005762808684,
+              "inhibition": 0.0,
+              "uncertainty_input": 0.0,
+              "learning": 0.09382714980170301
+            },
+            "training_rate_l2": 0.5976772436038472,
+            "held_out_commitment_rmse": 0.10740635967777969,
+            "held_out_variance_rmse": 0.020623048560649
+          }
+        }
+      },
+      "after": {
+        "conventional": {
+          "rates": {
+            "discovery_A": 0.0,
+            "discovery_B": 0.09457860834372936,
+            "discovery_C": 0.0,
+            "recruitment_A": 3.539429402409332,
+            "recruitment_B": 0.0,
+            "recruitment_C": 0.0,
+            "abandonment_A": 0.0,
+            "abandonment_B": 0.013516246069315695,
+            "abandonment_C": 0.0,
+            "inhibition": 0.006398098904256052
+          },
+          "training_rate_l2": 0.04547132980673856,
+          "held_out_commitment_rmse": 0.06797963674215635
+        },
+        "extended": {
+          "rates": {
+            "discovery_A": 0.0,
+            "discovery_B": 0.09457860834372937,
+            "discovery_C": 0.0,
+            "recruitment_A": 3.539429402409334,
+            "recruitment_B": 0.0,
+            "recruitment_C": 0.0,
+            "abandonment_A": 0.0,
+            "abandonment_B": 0.013516246069315691,
+            "abandonment_C": 0.0,
+            "inhibition": 0.006398098904256054,
+            "investigation_commitment": 0.0,
+            "uncertainty_input": 0.0,
+            "learning": 0.052805562905520166
+          },
+          "training_rate_l2": 0.04763521108429981,
+          "half_saturation_prior_units": 0.00033546425935345207,
+          "held_out_commitment_rmse": 0.06797963792210052,
+          "held_out_variance_rmse": 0.0010611450717866273
+        },
+        "reduction": {
+          "boundary": "saturated",
+          "method": "half-saturation reached profile endpoint",
+          "refit": {
+            "rates": {
+              "discovery_A": 0.0,
+              "discovery_B": 0.09457860834372939,
+              "discovery_C": 0.0,
+              "recruitment_A": 3.539429402409334,
+              "recruitment_B": 0.0,
+              "recruitment_C": 0.0,
+              "abandonment_A": 0.0,
+              "abandonment_B": 0.013516246069315691,
+              "abandonment_C": 0.0,
+              "inhibition": 0.006398098904256054,
+              "uncertainty_input": 0.0,
+              "learning": 0.05269116109452259
+            },
+            "training_rate_l2": 0.04763465536379941,
+            "held_out_commitment_rmse": 0.06797963792321705,
+            "held_out_variance_rmse": 0.0010610569883159138
+          }
+        }
+      }
+    }
+  }
+}

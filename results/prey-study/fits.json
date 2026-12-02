@@ -1,0 +1,208 @@
+{
+  "training_seeds": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    528,
+    529,
+    530,
+    531
+  ],
+  "holdout_seed": 532,
+  "models": {
+    "fixed": {
+      "coefficients": {
+        "r": 0.13136031622233385,
+        "a": 0.0008814905206377771,
+        "b": 0.0021863888751852615,
+        "c": 0.00024990273166321735,
+        "m": 0.0103329971026144
+      },
+      "coexistence": {
+        "prey": 41.348075844723915,
+        "predators": 43.4105663433526,
+        "stability": "stable spiral",
+        "eigenvalues": [
+          {
+            "real": -0.01822396845186799,
+            "imag": 0.02546794680312158
+          },
+          {
+            "real": -0.01822396845186799,
+            "imag": -0.02546794680312158
+          }
+        ]
+      },
+      "training_rmse": {
+        "prey": 8.251341926216046,
+        "predators": 2.5839600256951125
+      },
+      "holdout_rmse": {
+        "prey": 8.252477113521111,
+        "predators": 1.4942510329908132
+      },
+      "training_mean_holdout_rmse": {
+        "prey": 6.9708137394482,
+        "predators": 1.3658919320470482
+      }
+    },
+    "bayesian": {
+      "coefficients": {
+        "r": 0.17824576137106934,
+        "a": 0.001156757588762157,
+        "b": 0.0032849466153825266,
+        "c": 0.0003416851356796099,
+        "m": 0.021595972422500203
+      },
+      "coexistence": {
+        "prey": 63.20430761363362,
+        "predators": 32.00469024495798,
+        "stability": "stable spiral",
+        "eigenvalues": [
+          {
+            "real": -0.03655603123726424,
+            "imag": 0.030563393827016314
+          },
+          {
+            "real": -0.03655603123726424,
+            "imag": -0.030563393827016314
+          }
+        ]
+      },
+      "training_rmse": {
+        "prey": 10.844106430277202,
+        "predators": 2.838522361704525
+      },
+      "holdout_rmse": {
+        "prey": 12.377489111442518,
+        "predators": 3.039296449516173
+      },
+      "training_mean_holdout_rmse": {
+        "prey": 11.502035290193533,
+        "predators": 2.884008079298117
+      }
+    },
+    "active": {
+      "coefficients": {
+        "r": 0.19187464429287585,
+        "a": 0.0012161385544829668,
+        "b": 0.0031041829896938803,
+        "c": 0.00028979623395314466,
+        "m": 0.01629548458416031
+      },
+      "coexistence": {
+        "prey": 56.230836273721295,
+        "predators": 39.78185460057626,
+        "stability": "stable spiral",
+        "eigenvalues": [
+          {
+            "real": -0.0341922439716459,
+            "imag": 0.029038291810532496
+          },
+          {
+            "real": -0.0341922439716459,
+            "imag": -0.029038291810532496
+          }
+        ]
+      },
+      "training_rmse": {
+        "prey": 11.678559226684714,
+        "predators": 3.0615389101325365
+      },
+      "holdout_rmse": {
+        "prey": 12.558124153104155,
+        "predators": 3.5789454168069907
+      },
+      "training_mean_holdout_rmse": {
+        "prey": 11.36394154920813,
+        "predators": 3.5528964504544387
+      }
+    }
+  },
+  "feeding": {
+    "fixed": {
+      "prey_ticks": 412409,
+      "changed_moves": 130629,
+      "missed_safe_meals": 44768,
+      "meals": 99150
+    },
+    "bayesian": {
+      "prey_ticks": 432270,
+      "changed_moves": 784,
+      "missed_safe_meals": 154,
+      "meals": 97294
+    },
+    "active": {
+      "prey_ticks": 443353,
+      "changed_moves": 571,
+      "missed_safe_meals": 28,
+      "meals": 102248
+    }
+  },
+  "paired_effects": {
+    "fixed": {
+      "meals": {
+        "mean": -9.719334422508254,
+        "seeds": 32,
+        "units": "meals per 1000 prey-ticks, active minus fixed",
+        "seed_bootstrap_95": [
+          -11.85429137183906,
+          -7.4766498214563875
+        ]
+      },
+      "missed_safe_meals": {
+        "mean": -108.38161308514026,
+        "seeds": 32,
+        "units": "missed_safe_meals per 1000 prey-ticks, active minus fixed",
+        "seed_bootstrap_95": [
+          -111.62005798217714,
+          -105.35065253027916
+        ]
+      }
+    },
+    "bayesian": {
+      "meals": {
+        "mean": 5.531623680991924,
+        "seeds": 32,
+        "units": "meals per 1000 prey-ticks, active minus bayesian",
+        "seed_bootstrap_95": [
+          3.454449751730007,
+          7.683960744658284
+        ]
+      },
+      "missed_safe_meals": {
+        "mean": -0.29243162364556285,
+        "seeds": 32,
+        "units": "missed_safe_meals per 1000 prey-ticks, active minus bayesian",
+        "seed_bootstrap_95": [
+          -0.3574953314917802,
+          -0.22981644723750363
+        ]
+      }
+    }
+  }
+}

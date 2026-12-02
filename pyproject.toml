@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-of-inference"
+version = "0.1.0"
+description = "Simulations of active inference, collective sensing, and emergent behavior"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+
+[project.optional-dependencies]
+analysis = ["scipy>=1.10,<2", "matplotlib>=3.7,<4"]
+gui = ["pygame>=2.5,<3"]
+test = ["pytest>=7,<9.2"]
+
+[project.scripts]
+game-of-inference = "game_of_inference.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

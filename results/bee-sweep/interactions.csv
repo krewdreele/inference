@@ -1,0 +1,5 @@
+budget,deadline,strength_low,strength_high,connectivity_low,connectivity_high,seeds,accuracy_interaction,ci_low,ci_high
+free,30,0.0,1.5,0.0,1.0,32,0.21875,0.09375,0.375
+free,90,0.0,1.5,0.0,1.0,32,0.5,0.3125,0.6875
+fixed,30,0.0,1.5,0.0,1.0,32,0.1875,0.0625,0.34375
+fixed,90,0.0,1.5,0.0,1.0,32,0.28125,0.09375,0.46875
